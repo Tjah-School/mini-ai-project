@@ -105,7 +105,6 @@ Software-and-Symbolic-AI/
 |   |   ├── Said.md
 |   |   ├── Valiant.md
 |   |   ├── Victor.md
-├── README.md
 ├── Markdown Content_v1/
 │   ├── 0. Module Outline.md
 │   ├── 1. The Foundation of Software.md
@@ -119,15 +118,15 @@ Software-and-Symbolic-AI/
 │   ├── 1. Software.md
 │   ├── 2. Algorithm and Data Structure.md
 │   ├── 3. Symbolic AI.md
-│   ├── Assets/
-|   ├── Glossary/
-|   ├── Test Bank v1.md
+│   ├── Assets.md
+|   ├── Glossary.md
+|   ├── Test Bank v2.docx
 ├── Video Tutorials/
 |   ├── Video Planning.md
-├── Presentation/
+├── Presentation.pptx
 ├──  Project Plan.md
 ├── README.md
-└── Study Guide
+└── Study Guide.pdf
 ```
 
 ## 7. Quality Assurance
