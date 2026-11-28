@@ -112,7 +112,7 @@ Software-and-Symbolic-AI/
 │   ├── 3. How It Works: Mechanicals & Examples.md
 |   ├── 4. Symbolic AI vs. Modern Machine Learning.md
 |   ├── 5. The Modern Revival: Hybrid AI (Neuro-Symbolic AI).md 
-│   └── Assets.md
+│   └── Assets
 ├── Markdown_Content_v2
 │   ├── 0. Module Outline.md
 │   ├── 1. Software.md
@@ -156,7 +156,7 @@ Narration, visual demonstrations, step-by-step explanations, and recap questions
 
 ## 10. Starting Point and Reading Order
 
-**Start here:** `Markdown Content/0. Module Outline.md` gives an overview of the whole module before any chapter is read.
+**Start here:** `Markdown Content_v2/0. Module Outline.md` gives an overview of the whole module before any chapter is read.
 
 **Recommended reading order:**
 1. `README.md` (this file): project purpose, audience, and team
@@ -166,8 +166,8 @@ Narration, visual demonstrations, step-by-step explanations, and recap questions
 5. `Markdown Content_v2/3. Symbolic AI.md`: builds on logic and algorithms from the earlier chapters
 
 After the Markdown content, the other deliverables can be viewed in any order:
-- `Study Plan/`: Study Guide
-- `Presentation/`: presentation slides
+- `Study Plan.pdf`: Study Guide
+- `Presentation.pptx`: presentation slides
 - `Video Tutorials/`: video tutorial
 
 ## 11. Final Version Information
