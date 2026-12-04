@@ -52,7 +52,7 @@
 
 <img width="800" height="781" alt="image" src="https://github.com/user-attachments/assets/ea9564ee-bb11-49b0-a380-5f68aee57629" />
 
-## 26-27 Novemeber 2026
+## 26-28 Novemeber 2026
 
 ### Generating Image for Markdwon Content
 <img width="997" height="786" alt="image" src="https://github.com/user-attachments/assets/3bf9d845-9fd6-4a12-966e-0789c36e50f6" />
@@ -96,4 +96,68 @@ I ask the AI to verify the number of images, to doudle check whether I put the i
 <img width="857" height="712" alt="image" src="https://github.com/user-attachments/assets/518f74d7-2a23-48ce-a78b-c78921f53e2a" />
 
 <img width="871" height="461" alt="image" src="https://github.com/user-attachments/assets/387462b5-cbe3-4247-814b-5185f1b4a994" />
+
+### Making Submission Report
+
+<img width="862" height="816" alt="image" src="https://github.com/user-attachments/assets/8732ff83-ffae-49b2-9646-28d4727dec86" />
+
+<img width="711" height="221" alt="image" src="https://github.com/user-attachments/assets/2d454d26-5f26-4572-9936-4cb8746bbc2c" />
+
+<img width="802" height="731" alt="image" src="https://github.com/user-attachments/assets/2e4acf71-bce1-453f-8e32-db813ce2710a" />
+
+ I ask and do some revision to the submission report
+
+## 1-4 Dec 2026
+
+### Making the Slide and Script for the project showcase video
+<img width="30%" height="30%" alt="image" src="https://github.com/user-attachments/assets/20b7e586-4da2-45f8-83cc-24cea9766281" />
+
+<img width="30%" height="30%" alt="image" src="https://github.com/user-attachments/assets/edf40691-a347-4214-a01f-71c4d052dabe" />
+
+<img width="30%" height="30%" alt="image" src="https://github.com/user-attachments/assets/30720d83-bf35-41c3-a211-188fa002a4e5" />
+
+<img width="30%" height="30%" alt="image" src="https://github.com/user-attachments/assets/ad4a1bbc-b678-45e4-ab3a-a36db669c640" />
+
+<img width="30%" height="30%" alt="image" src="https://github.com/user-attachments/assets/1f1b0a12-7810-490d-94e4-aafb90e692cf" />
+
+<img width="30%" height="30%" alt="image" src="https://github.com/user-attachments/assets/cc4ec71d-430d-4e5a-961a-1986a0c39cdc" />
+
+After doing many revision of the slide
+
+<img width="30%" height="30%" alt="image" src="https://github.com/user-attachments/assets/6673ec10-3df0-4346-9a10-0f16c4f79920" />
+
+<img width="30%" height="30%" alt="image" src="https://github.com/user-attachments/assets/a02c5d8f-1a45-4d4a-b9af-76ed511fdd23" />
+
+Before the video tutorial is not yet done, and now (2 Dec 2026) it is already done, so continue updating the slide and script
+
+<img width="30%" height="30%" alt="image" src="https://github.com/user-attachments/assets/f1788be7-0600-49a7-ae3d-9694a6b881f1" />
+
+<img width="30%" height="30%" alt="image" src="https://github.com/user-attachments/assets/ef5f0708-933a-47ab-ae33-97ec1a583d7f" />
+
+<img width="30%" height="30%" alt="image" src="https://github.com/user-attachments/assets/2d6ea4a2-6cba-42f3-b65b-745fcb46df25" />
+
+Doing many Revisions...
+
+<img width="30%" height="30%" alt="image" src="https://github.com/user-attachments/assets/0126ca7b-c8f9-46eb-bf4c-0cf2c6a61daa" />
+
+<img width="30%" height="30%" alt="image" src="https://github.com/user-attachments/assets/6767a46c-967e-438d-a3af-ea028f5eebb0" />
+
+Before the game is still the one in stage 2, and now it is already the new one, so continue updating the slide and script
+
+<img width="30%" height="30%" alt="image" src="https://github.com/user-attachments/assets/454de16e-183c-4cdb-b23f-3897fe2d8e48" />
+
+<img width="30%" height="30%" alt="image" src="https://github.com/user-attachments/assets/800f9b30-9815-4669-bf3c-c4a169005a9b" />
+
+<img width="30%" height="30%" alt="image" src="https://github.com/user-attachments/assets/11705d3c-e868-4502-a30f-fa1b6729dd0a" />
+
+<img width="30%" height="30%" alt="image" src="https://github.com/user-attachments/assets/b755e07e-6445-4833-9470-283003fe209e" />
+
+<img width="30%" height="30%" alt="image" src="https://github.com/user-attachments/assets/83bea739-f5ec-42d5-901e-111e577e23fb" />
+
+
+### Making the audio of the character (fish.auio)
+<img width="1917" height="858" alt="image" src="https://github.com/user-attachments/assets/ac9e5a87-3dd5-4791-af37-40be02ac2bcd" />
+
+### Making the video of the character (freelipsync)
+<img width="1917" height="860" alt="image" src="https://github.com/user-attachments/assets/3e21af40-11b3-4d73-8972-e262a9b23e2e" />
 
